@@ -181,3 +181,46 @@ form?.addEventListener("submit", async (e) => {
     });
   }
 });
+
+// ===== Project Filter Logic =====
+const filterButtons = document.querySelectorAll(".filter-btn");
+const projectCards = document.querySelectorAll(".project-card");
+
+filterButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    // Remove active class from all buttons
+    filterButtons.forEach((b) => b.classList.remove("active"));
+    // Add active class to current button
+    btn.classList.add("active");
+
+    const filterValue = btn.getAttribute("data-filter");
+
+    projectCards.forEach((card) => {
+      const cardCategory = card.getAttribute("data-category");
+      if (filterValue === "all" || cardCategory === filterValue) {
+        card.classList.remove("hide-project");
+      } else {
+        card.classList.add("hide-project");
+      }
+    });
+  });
+});
+
+// ===== Back to Top Button Logic =====
+const backToTopBtn = document.getElementById("back-to-top");
+
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 300) {
+    backToTopBtn?.classList.add("show");
+  } else {
+    backToTopBtn?.classList.remove("show");
+  }
+});
+
+backToTopBtn?.addEventListener("click", () => {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+});
+

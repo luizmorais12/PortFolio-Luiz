@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Luiz Henrique Morais dos Santos | Desenvolvedor Full-Stack</title>
   <meta name="description" content="Portfólio profissional de Luiz Henrique Morais dos Santos — Desenvolvedor Full-Stack e Supervisor de Informática em Poá-SP." />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=2" />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&family=Orbitron:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
@@ -66,10 +66,25 @@
   <section id="sobre" class="section" data-aos="fade-up">
     <h2>Sobre Mim</h2>
     <div class="sobre-grid">
-      <img src="./img/luiz.jpg" alt="Foto de Luiz Henrique" class="perfil">
+      <img src="./img/luiz.png" alt="Foto de Luiz Henrique" class="perfil">
       <div class="sobre-texto">
         <p>Sou apaixonado por tecnologia, automação e soluções que impactam positivamente pessoas e processos. Atuo como Tecnico de Informática no Instituto Alpha de Medicina, em Poá-SP, liderando projetos internos, infraestrutura VMware e sistemas corporativos.</p>
         <p>Com formação em <strong>Análise e Desenvolvimento de Sistemas (FATEC)</strong> e <strong>Pós-Graduação em Desenvolvimento Full-Stack (FIAP)</strong>, busco unir técnica e inovação para entregar resultados reais.</p>
+        
+        <div class="sobre-stats">
+          <div class="stat-box">
+            <h3>+4 Anos</h3>
+            <p>Atuação & Estudos</p>
+          </div>
+          <div class="stat-box">
+            <h3>+10</h3>
+            <p>Projetos Criados</p>
+          </div>
+          <div class="stat-box">
+            <h3>2</h3>
+            <p>Especializações</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -128,9 +143,17 @@
   <!-- Projetos -->
 <section id="projetos" class="section" data-aos="fade-up">
   <h2>Projetos em Destaque</h2>
+  
+  <div class="project-filters">
+    <button class="filter-btn active" data-filter="all">Todos</button>
+    <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+    <button class="filter-btn" data-filter="frontend">Front-End</button>
+    <button class="filter-btn" data-filter="desktop">Desktop</button>
+  </div>
+
   <div class="projects">
     <!-- 1. DashBoardIntranet -->
-    <div class="card project-card" data-tilt>
+    <div class="card project-card" data-category="frontend" data-tilt>
       <div class="card-img" style="background-image: url('./img/intranet.jpg');"></div>
       <div class="card-content">
         <h3>DashBoardIntranet</h3>
@@ -142,7 +165,7 @@
     </div>
 
     <!-- 2. DreamParty -->
-    <div class="card project-card" data-tilt>
+    <div class="card project-card" data-category="fullstack" data-tilt>
       <div class="card-img" style="background-image: url('./img/dreamparty.png');"></div>
       <div class="card-content">
         <h3>DreamParty</h3>
@@ -159,7 +182,7 @@
     </div>
 
     <!-- 3. MagicalParty -->
-    <div class="card project-card" data-tilt>
+    <div class="card project-card" data-category="fullstack" data-tilt>
       <div class="card-img" style="background-image: url('./img/magicalparty.png');"></div>
       <div class="card-content">
         <h3>MagicalParty</h3>
@@ -176,7 +199,7 @@
     </div>
 
     <!-- 4. Ambiente Virtual de Aprendizagem -->
-    <div class="card project-card" data-tilt>
+    <div class="card project-card" data-category="frontend" data-tilt>
       <div class="card-img" style="background-image: url('./img/ava.png');"></div>
       <div class="card-content">
         <h3>Ambiente Virtual de Aprendizagem</h3>
@@ -188,7 +211,7 @@
     </div>
 
     <!-- 5. Barbearia -->
-    <div class="card project-card" data-tilt>
+    <div class="card project-card" data-category="fullstack" data-tilt>
       <div class="card-img" style="background-image: url('./img/barbearia.jpg');"></div>
       <div class="card-content">
         <h3>Agendamento Barbearia</h3>
@@ -200,7 +223,7 @@
     </div>
 
     <!-- 6. Projeção Patrimonial -->
-    <div class="card project-card" data-tilt>
+    <div class="card project-card" data-category="fullstack" data-tilt>
       <div class="card-img" style="background-image: url('./img/calendario.png');"></div>
       <div class="card-content">
         <h3>Projeção Patrimonial</h3>
@@ -212,7 +235,7 @@
     </div>
 
     <!-- 7. Calendario de Reuniões -->
-    <div class="card project-card" data-tilt>
+    <div class="card project-card" data-category="fullstack" data-tilt>
       <div class="card-img" style="background-image: url('./img/calemdario.jpg');"></div>
       <div class="card-content">
         <h3>Calendário de Reuniões</h3>
@@ -224,7 +247,7 @@
     </div>
 
     <!-- 8. CRUD Pizzaria -->
-    <div class="card project-card" data-tilt>
+    <div class="card project-card" data-category="desktop" data-tilt>
       <div class="card-img" style="background-image: url('./img/pizzaria.jpg');"></div>
       <div class="card-content">
         <h3>CRUD Pizzaria</h3>
@@ -251,7 +274,7 @@
       <i class="fab fa-github"></i>
       <span>GitHub</span>
     </a>
-    <a href="./img/Curriculo.Luiz .pdf" download class="contact-card">
+    <a href="./img/Curriculo_Luiz.pdf" download class="contact-card">
       <i class="fas fa-file-alt"></i>
       <span>Currículo</span>
     </a>
@@ -312,9 +335,18 @@
   <section id="contato" class="section" data-aos="fade-up">
     <h2>Contato</h2>
     <form id="contact-form">
-      <input type="text" name="from_name" placeholder="Seu nome" required />
-      <input type="email" name="from_email" placeholder="Seu e-mail" required />
-      <textarea name="message" placeholder="Sua mensagem..." required></textarea>
+      <div class="input-group">
+        <input type="text" name="from_name" id="name-input" placeholder=" " required />
+        <label for="name-input">Seu nome</label>
+      </div>
+      <div class="input-group">
+        <input type="email" name="from_email" id="email-input" placeholder=" " required />
+        <label for="email-input">Seu e-mail</label>
+      </div>
+      <div class="input-group">
+        <textarea name="message" id="message-input" placeholder=" " required></textarea>
+        <label for="message-input">Sua mensagem...</label>
+      </div>
       <button type="submit">Enviar</button>
       <p id="form-status"></p>
     </form>
@@ -327,7 +359,7 @@
   </section>
 
   <!-- CV -->
-  <a href="./img/Curriculo.Luiz .pdf" class="floating-cv" download title="Baixar Currículo">
+  <a href="./img/Curriculo_Luiz.pdf" class="floating-cv" download title="Baixar Currículo">
     <i class="fas fa-file-download"></i>
   </a>
 
@@ -344,6 +376,11 @@
   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-  <script defer src="script.js"></script>
+  <!-- Back to Top Button -->
+  <button id="back-to-top" title="Voltar ao topo">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script defer src="script.js?v=2"></script>
 </body>
 </html>
